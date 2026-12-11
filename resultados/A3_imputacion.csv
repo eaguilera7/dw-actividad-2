@@ -1,0 +1,3 @@
+variable,n,faltantes_antes,media_observada,media_knn,media_mice,faltantes_knn,faltantes_mice
+Ingresos_Clean,2000,118,2748.79117959617,2741.9875,2757.3625,0,0
+Score_Credito,2000,198,572.551054384018,572.094,571.87,0,0
